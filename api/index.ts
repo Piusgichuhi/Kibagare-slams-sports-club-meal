@@ -7,24 +7,23 @@ dotenv.config();
 const app = express();
 app.use(express.json());
 
-// Enable CORS
+// Enable CORS for all routes
 app.use((req, res, next) => {
   res.header('Access-Control-Allow-Origin', '*');
-  res.header('Access-Control-Allow-Headers', 'Origin, X-Requested-With, Content-Type, Accept');
+  res.header('Access-Control-Allow-Headers', 'Origin, X-Requested-With, Content-Type, Accept, Authorization');
   res.header('Access-Control-Allow-Methods', 'GET, POST, PUT, DELETE, OPTIONS');
   if (req.method === 'OPTIONS') {
-    res.sendStatus(200);
-  } else {
-    next();
+    return res.sendStatus(200);
   }
+  next();
 });
 
-// Database Connection
+// MongoDB Connection
 let db: Db | null = null;
 let client: MongoClient | null = null;
 let isMongoActive = false;
 
-// In-memory store for fallback
+// In-memory fallback storage
 const memoryStore: Record<string, any[]> = {
   players: [],
   menuItems: [],
@@ -33,8 +32,8 @@ const memoryStore: Record<string, any[]> = {
   chefWorkLogs: []
 };
 
-// Initial data (import your actual data)
-// You should move these to a separate data file
+// Import your initial data - adjust the path as needed
+// You may need to copy your initial data here or import from a shared file
 const INITIAL_PLAYERS: any[] = [];
 const INITIAL_MENU_ITEMS: any[] = [];
 const INITIAL_ORDERS: any[] = [];
@@ -44,7 +43,7 @@ const INITIAL_CHEF_LOGS: any[] = [];
 async function connectToMongo() {
   const uri = process.env.MONGODB_URI;
   if (!uri) {
-    console.log('MongoDB URI not found, using in-memory storage');
+    console.log('MongoDB URI not found, using memory storage');
     return;
   }
   try {
@@ -57,12 +56,12 @@ async function connectToMongo() {
     isMongoActive = true;
     console.log('✅ Connected to MongoDB');
   } catch (err) {
-    console.error('❌ MongoDB connection failed:', err);
+    console.error('MongoDB connection failed:', err);
     isMongoActive = false;
   }
 }
 
-// Initialize connection
+// Connect on function load
 connectToMongo();
 
 // Helper functions
@@ -145,7 +144,7 @@ app.get('/api/health', (req, res) => {
     status: 'OK', 
     timestamp: new Date(),
     mongodb: isMongoActive,
-    message: 'API is working!'
+    message: 'API is working on Vercel!'
   });
 });
 
@@ -154,6 +153,15 @@ app.get('/api/live-status', (req, res) => {
     liveMode: true, 
     database: isMongoActive ? 'MongoDB' : 'Memory Store',
     version: '1.0.0'
+  });
+});
+
+// Test endpoint
+app.get('/api/test', (req, res) => {
+  res.json({ 
+    message: 'API is working!', 
+    timestamp: new Date(),
+    mongodb: isMongoActive
   });
 });
 
@@ -264,10 +272,14 @@ app.post('/api/chef-work-logs', async (req, res) => {
 });
 
 app.post('/api/seed', async (req, res) => {
-  if (isMongoActive && db) {
-    // Add seeding logic here
+  if (!isMongoActive) {
+    memoryStore.players = [...INITIAL_PLAYERS];
+    memoryStore.menuItems = [...INITIAL_MENU_ITEMS];
+    memoryStore.orders = [...INITIAL_ORDERS];
+    memoryStore.chatMessages = [...INITIAL_CHAT_MESSAGES];
+    memoryStore.chefWorkLogs = [...INITIAL_CHEF_LOGS];
   }
-  res.json({ success: true });
+  res.json({ success: true, message: 'Database seeded' });
 });
 
 // Export for Vercel
