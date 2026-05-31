@@ -1,0 +1,6 @@
+{
+  "name": "Kibagare Slams Sport Club",
+  "description": "High-performance diet ordering, athlete profiles, and kitchen dispatch command center for Kibagare Slams Sport Club.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

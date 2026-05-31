@@ -1,0 +1,58 @@
+[
+  {
+    "id": "m1",
+    "name": "High-Protein Oatmeal with Berries",
+    "description": "Organic rolled oats cook in almond milk, loaded with whey protein, chia seeds, fresh blueberries, and raw honey.",
+    "price": 9.5,
+    "category": "breakfast",
+    "isAvailable": true
+  },
+  {
+    "id": "m2",
+    "name": "Loaded Avocado & Poached Egg Toast",
+    "description": "Sourdough toast topped with crushed avocado, chili flakes, two poached egg whites, micro-greens, and micro-minerals.",
+    "price": 12,
+    "category": "breakfast",
+    "isAvailable": true
+  },
+  {
+    "id": "m3",
+    "name": "Grilled Salmon with Quinoa & Asparagus",
+    "description": "Wild-caught salmon fillet seasoned with lemon herb, served alongside fluffy red quinoa and steamed asparagus spears.",
+    "price": 18.5,
+    "category": "lunch",
+    "isAvailable": true
+  },
+  {
+    "id": "m4",
+    "name": "Lean Teriyaki Beef & Broccoli Bow",
+    "description": "Lean tenderloin strips sautéed with broccoli florets in a low-sodium teriyaki ginger sauce over brown basmati rice.",
+    "price": 16,
+    "category": "lunch",
+    "isAvailable": true
+  },
+  {
+    "id": "m5",
+    "name": "Smoked Turkey & Hummus Performance Wrap",
+    "description": "High-fiber spinach tortilla with sliced lean turkey breast, house garlic hummus, spinach, and shredded carrots.",
+    "price": 11.5,
+    "category": "lunch",
+    "isAvailable": true
+  },
+  {
+    "id": "m6",
+    "name": "Ribeye Steak with Sweet Potato Mash",
+    "description": "Succulent 8oz lean grass-fed grass-finished ribeye, sweet potato purée with a dash of cinnamon, roasted brussels sprouts.",
+    "price": 24,
+    "category": "dinner",
+    "isAvailable": true
+  },
+  {
+    "id": "m7",
+    "name": "Mediterranean Grilled Chicken Tabbouleh",
+    "description": "Marinated herbs breast, bulgur wheat salad with diced cucumbers, tomatoes, parsley, extra virgin olive oil, and feta.",
+    "price": 15,
+    "category": "dinner",
+    "isAvailable": true
+  }
+]

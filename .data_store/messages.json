@@ -1,0 +1,116 @@
+[
+  {
+    "id": "msg-1",
+    "sender": "coach",
+    "senderName": "Coach Bobby",
+    "text": "Hey Team! Let’s make sure we track our daily meal budget. Our current cap is KSh 300.",
+    "timestamp": "2026-05-28T09:00:00.000Z",
+    "type": "general"
+  },
+  {
+    "id": "msg-2",
+    "sender": "chef",
+    "senderName": "Chef de Cuisine",
+    "text": "Acknowledged, Coach. I’ve just generated and logged a budget report for yesterday’s menu. Check it out!",
+    "timestamp": "2026-05-28T10:15:00.000Z",
+    "type": "general"
+  },
+  {
+    "id": "msg-3",
+    "sender": "chef",
+    "senderName": "Chef de Cuisine",
+    "text": "Automated Budget Report for May 28th:",
+    "timestamp": "2026-05-28T10:16:00.000Z",
+    "type": "budget",
+    "budgetData": {
+      "date": "2026-05-28",
+      "totalBudgetLimit": 300,
+      "actualCost": 198.5,
+      "mealsCount": 12,
+      "status": "under"
+    }
+  },
+  {
+    "sender": "chef",
+    "senderName": "Chef de Cuisine",
+    "type": "budget",
+    "text": "Budget report finalized for Day: 2026-05-31. Total spent is $0.00.",
+    "budgetData": {
+      "date": "2026-05-31",
+      "totalBudgetLimit": 300,
+      "actualCost": 0,
+      "mealsCount": 0,
+      "status": "under"
+    },
+    "id": "msg_1780253500085_gkr0x",
+    "timestamp": "2026-05-31T18:51:40.085Z"
+  },
+  {
+    "sender": "chef",
+    "senderName": "Chef de Cuisine",
+    "type": "budget",
+    "text": "Budget report finalized for Day: 2026-05-31. Total spent is $0.00.",
+    "budgetData": {
+      "date": "2026-05-31",
+      "totalBudgetLimit": 300,
+      "actualCost": 0,
+      "mealsCount": 0,
+      "status": "under"
+    },
+    "id": "msg_1780253501334_8s74l",
+    "timestamp": "2026-05-31T18:51:41.334Z"
+  },
+  {
+    "sender": "chef",
+    "senderName": "Chef de Cuisine",
+    "type": "budget",
+    "text": "Budget report finalized for Day: 2026-05-28. Total spent is $52.00.",
+    "budgetData": {
+      "date": "2026-05-28",
+      "totalBudgetLimit": 300,
+      "actualCost": 52,
+      "mealsCount": 3,
+      "status": "under"
+    },
+    "id": "msg_1780253503040_hq4im",
+    "timestamp": "2026-05-31T18:51:43.040Z"
+  },
+  {
+    "sender": "chef",
+    "senderName": "Chef de Cuisine",
+    "type": "budget",
+    "text": "Budget report finalized for Day: 2026-05-28. Total spent is $52.00.",
+    "budgetData": {
+      "date": "2026-05-28",
+      "totalBudgetLimit": 300,
+      "actualCost": 52,
+      "mealsCount": 3,
+      "status": "under"
+    },
+    "id": "msg_1780253506291_jymod",
+    "timestamp": "2026-05-31T18:51:46.291Z"
+  },
+  {
+    "sender": "chef",
+    "senderName": "Chef de Cuisine",
+    "text": "p",
+    "type": "general",
+    "id": "msg_1780253508991_bgtp6",
+    "timestamp": "2026-05-31T18:51:48.991Z"
+  },
+  {
+    "sender": "chef",
+    "senderName": "Chef de Cuisine",
+    "type": "budget",
+    "text": "Budget report finalized for Day: 2026-05-28. Total spent is $52.00.",
+    "budgetData": {
+      "date": "2026-05-28",
+      "totalBudgetLimit": 300,
+      "actualCost": 52,
+      "mealsCount": 3,
+      "status": "under"
+    },
+    "id": "msg_1780253554962_1sg41",
+    "timestamp": "2026-05-31T18:52:34.962Z"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "log-1",
+    "date": "2026-05-28",
+    "hoursWorked": 8.5,
+    "shiftType": "Full Day",
+    "completedMealsCount": 12,
+    "totalCost": 198.5,
+    "notes": "Prepared signature High-Protein Oatmeal for breakfast. Served 12 athletes rich nutritional lunch including Grilled Salmon and Turkey wraps. Cleaned counters and prepped tomorrow ingredients.",
+    "badge": "Nutritional MasterClass 🎓"
+  },
+  {
+    "id": "log-2",
+    "date": "2026-05-27",
+    "hoursWorked": 4,
+    "shiftType": "Lunch",
+    "completedMealsCount": 8,
+    "totalCost": 112,
+    "notes": "Saka and Rice loved the Salmon. Budget was tightly controlled. Spoke with Coach on future calorie specifications.",
+    "badge": "Budget Champion 💡"
+  }
+]
