@@ -6,3 +6,13 @@ coverage/
 *.log
 .env*
 !.env.example
+# Create or edit .gitignore file
+echo ".env" >> .gitignore
+echo ".env.local" >> .gitignore
+echo ".env.production" >> .gitignore
+echo ".env.development" >> .gitignore
+
+# Add .gitignore to git
+git add .gitignore
+git commit -m "Add .env files to .gitignore for security"
+git push origin main
