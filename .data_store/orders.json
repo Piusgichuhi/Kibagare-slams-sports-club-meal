@@ -22,7 +22,7 @@
     "mealPrice": 24,
     "orderDate": "2026-05-28",
     "mealTime": "dinner",
-    "status": "served",
+    "status": "preparing",
     "specialInstructions": "Medium-rare steak, please!"
   },
   {
@@ -35,7 +35,7 @@
     "mealPrice": 9.5,
     "orderDate": "2026-05-28",
     "mealTime": "breakfast",
-    "status": "served",
+    "status": "pending",
     "specialInstructions": "Ensure almond milk is unsweetened."
   }
 ]

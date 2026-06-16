@@ -208,7 +208,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
           <div className="my-12 relative z-10 text-left space-y-4">
             <h2 className="text-3xl sm:text-4xl font-black text-white leading-tight uppercase tracking-tight italic">
               Kibagare Slams <br />
-              <span className="text-red-500 font-sans">Sport Club</span>
+              <span className="text-red-500 font-sans">Football club</span>
             </h2>
             <div className="w-12 h-1 bg-red-600 rounded"></div>
             <p className="text-xs text-neutral-400 leading-relaxed max-w-sm">
